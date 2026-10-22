@@ -1,0 +1,38 @@
+
+CAN receive test: 500 kbps, RX=GPIO19 TX=GPIO20, PIO0.
+Expect STD ID 0x012, DLC=5, ASCII hello.
+Expect EXT ID 0x00ABCDEF, DLC=5, ASCII world.
+CAN ACK enabled; application RX only.
+STATUS rx=314 hello_ok=157 world_ok=157 parse_errors=1 driver_overflows=0 queue_drops=0
+RX #315 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=158)
+RX #316 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=158)
+RX #317 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=159)
+RX #318 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=159)
+RX #319 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=160)
+STATUS rx=319 hello_ok=160 world_ok=159 parse_errors=1 driver_overflows=0 queue_drops=0
+RX #320 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=160)
+RX #321 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=161)
+RX #322 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=161)
+RX #323 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=162)
+RX #324 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=162)
+STATUS rx=324 hello_ok=162 world_ok=162 parse_errors=1 driver_overflows=0 queue_drops=0
+RX #325 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=163)
+RX #326 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=163)
+RX #327 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=164)
+RX #328 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=164)
+RX #329 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=165)

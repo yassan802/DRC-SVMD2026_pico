@@ -1,0 +1,104 @@
+
+CAN receive test: 500 kbps, RX=GPIO19 TX=GPIO20, PIO0.
+Expect STD ID 0x012, DLC=5, ASCII hello.
+Expect EXT ID 0x00ABCDEF, DLC=5, ASCII world.
+CAN ACK enabled; application RX only.
+STATUS rx=282 hello_ok=141 world_ok=141 parse_errors=2 driver_overflows=0 queue_drops=0
+RX #283 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=142)
+RX #284 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=142)
+RX #285 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=143)
+RX #286 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=143)
+RX #287 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=144)
+STATUS rx=287 hello_ok=143 world_ok=144 parse_errors=2 driver_overflows=0 queue_drops=0
+RX #288 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=144)
+RX #289 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=145)
+RX #290 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=145)
+RX #291 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=146)
+RX #292 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=146)
+STATUS rx=292 hello_ok=146 world_ok=146 parse_errors=2 driver_overflows=0 queue_drops=0
+RX #293 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=147)
+RX #294 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=147)
+RX #295 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=148)
+RX #296 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=148)
+RX #297 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=149)
+STATUS rx=297 hello_ok=148 world_ok=149 parse_errors=2 driver_overflows=0 queue_drops=0
+RX #298 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=149)
+RX #299 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=150)
+RX #300 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=150)
+RX #301 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=151)
+RX #302 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=151)
+STATUS rx=302 hello_ok=151 world_ok=151 parse_errors=2 driver_overflows=0 queue_drops=0
+RX #303 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=152)
+RX #304 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=152)
+RX #305 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=153)
+RX #306 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=153)
+RX #307 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=154)
+STATUS rx=307 hello_ok=153 world_ok=154 parse_errors=2 driver_overflows=0 queue_drops=0
+RX #308 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=154)
+RX #309 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=155)
+RX #310 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=155)
+RX #311 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=156)
+RX #312 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=156)
+STATUS rx=312 hello_ok=156 world_ok=156 parse_errors=2 driver_overflows=0 queue_drops=0
+RX #313 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=157)
+RX #314 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=157)
+RX #315 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=158)
+RX #316 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=158)
+RX #317 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=159)
+STATUS rx=317 hello_ok=158 world_ok=159 parse_errors=2 driver_overflows=0 queue_drops=0
+RX #318 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=159)
+RX #319 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=160)
+RX #320 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=160)
+RX #321 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=161)
+RX #322 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=161)
+STATUS rx=322 hello_ok=161 world_ok=161 parse_errors=2 driver_overflows=0 queue_drops=0
+RX #323 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=162)
+RX #324 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=162)
+RX #325 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=163)
+RX #326 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=163)
+RX #327 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=164)

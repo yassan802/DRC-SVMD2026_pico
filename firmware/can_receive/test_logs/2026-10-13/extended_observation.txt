@@ -1,0 +1,258 @@
+[+6ms COM3] 
+CAN receive test: 500 kbps, RX=GPIO19 TX=GPIO20, PIO0.
+Expect STD ID 0x012, DLC=5, ASCII hello.
+Expect EXT ID 0x00ABCDEF, DLC=5, ASCII world.
+CAN ACK enabled; application RX only.
+STATUS rx=282 hello_ok=141 world_ok=141 parse_errors=2 driver_overflows=0 queue_drops=0
+
+[+98ms COM3] RX #283 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=142)
+
+[+99ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+1104ms COM3] RX #284 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=142)
+
+[+1110ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+2098ms COM3] RX #285 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=143)
+
+[+2099ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+3105ms COM3] RX #286 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=143)
+
+[+3107ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+4099ms COM3] RX #287 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=144)
+
+[+4100ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+5002ms COM3] STATUS rx=287 hello_ok=143 world_ok=144 parse_errors=2 driver_overflows=0 queue_drops=0
+
+[+5104ms COM3] RX #288 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=144)
+
+[+5105ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+6101ms COM3] RX #289 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=145)
+
+[+6102ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+7099ms COM3] RX #290 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=145)
+
+[+7099ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+8100ms COM3] RX #291 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=146)
+
+[+8102ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+9098ms COM3] RX #292 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+
+[+9099ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+9139ms COM3] STD hello OK (count=146)
+
+[+9983ms COM3] STATUS rx=292 hello_ok=146 world_ok=146 parse_errors=2 driver_overflows=0 queue_drops=0
+
+[+10103ms COM3] RX #293 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=147)
+
+[+10103ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+11102ms COM3] RX #294 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=147)
+
+[+11103ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+12099ms COM3] RX #295 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=148)
+
+[+12101ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+13101ms COM3] RX #296 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=148)
+
+[+13102ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+14100ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+14134ms COM3] RX #297 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=149)
+
+[+15002ms COM3] STATUS rx=297 hello_ok=148 world_ok=149 parse_errors=2 driver_overflows=0 queue_drops=0
+
+[+15101ms COM3] RX #298 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=149)
+
+[+15102ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+16101ms COM3] RX #299 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+[+16102ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+16136ms COM3] 
+EXT world OK (count=150)
+
+[+17101ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: 
+[+17139ms COM3] RX #300 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=150)
+
+[+17141ms COM4] accepted (rc=1)
+
+[+18136ms COM3] RX #301 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=151)
+
+[+18137ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+19106ms COM3] RX #302 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=151)
+
+[+19107ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+20032ms COM3] STATUS rx=302 hello_ok=151 world_ok=151 parse_errors=2 driver_overflows=0 queue_drops=0
+
+[+20135ms COM3] RX #303 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=152)
+
+[+20136ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+21136ms COM3] RX #304 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=152)
+
+[+21137ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+22102ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted
+[+22134ms COM3] RX #305 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=153)
+
+[+22135ms COM4]  (rc=1)
+
+[+23103ms COM3] RX #306 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=153)
+
+[+23104ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+24135ms COM3] RX #307 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=154)
+
+[+24136ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+24998ms COM3] STATUS rx=307 hello_ok=153 world_ok=154 parse_errors=2 driver_overflows=0 queue_drops=0
+
+[+25111ms COM3] RX #308 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=154)
+
+[+25111ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+26102ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: 
+[+26135ms COM3] RX #309 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=155)
+
+[+26135ms COM4] accepted (rc=1)
+
+[+27103ms COM3] RX #310 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=155)
+
+[+27104ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+28103ms COM3] RX #311 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+[+28104ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+28135ms COM3] 
+EXT world OK (count=156)
+
+[+29103ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+29130ms COM3] RX #312 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=156)
+
+[+29999ms COM3] STATUS rx=312 hello_ok=156 world_ok=156 parse_errors=2 driver_overflows=0 queue_drops=0
+
+[+30115ms COM3] RX #313 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=157)
+
+[+30115ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+31108ms COM3] RX #314 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=157)
+
+[+31109ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+32103ms COM3] RX #315 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=158)
+
+[+32104ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+33109ms COM3] RX #316 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=158)
+
+[+33109ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+34102ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+34132ms COM3] RX #317 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=159)
+
+[+34999ms COM3] STATUS rx=317 hello_ok=158 world_ok=159 parse_errors=2 driver_overflows=0 queue_drops=0
+
+[+35102ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+35136ms COM3] RX #318 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=159)
+
+[+36103ms COM3] RX #319 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=160)
+
+[+36103ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+37102ms COM3] RX #320 id=0x012 STD dlc=5 data=68 65 
+[+37103ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+37133ms COM3] 6C 6C 6F ascii="hello"
+STD hello OK (count=160)
+
+[+38115ms COM3] RX #321 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=161)
+
+[+38115ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+39101ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1
+[+39131ms COM3] RX #322 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=161)
+
+[+39131ms COM4] )
+
+[+39999ms COM3] STATUS rx=322 hello_ok=161 world_ok=161 parse_errors=2 driver_overflows=0 queue_drops=0
+
+[+40102ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+40140ms COM3] RX #323 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=162)
+
+[+41102ms COM3] RX #324 id=0x012 STD dlc=5 data=68 65
+[+41102ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+41131ms COM3]  6C 6C 6F ascii="hello"
+STD hello OK (count=162)
+
+[+42102ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+42132ms COM3] RX #325 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C 64 ascii="world"
+EXT world OK (count=163)
+
+[+43116ms COM3] RX #326 id=0x012 STD dlc=5 data=68 65 6C 6C 6F ascii="hello"
+STD hello OK (count=163)
+
+[+43116ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+44102ms COM3] RX #327 id=0x00ABCDEF EXT dlc=5 data=77 6F 72 6C
+[+44103ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+44131ms COM3]  64 ascii="world"
+EXT world OK (count=164)
+

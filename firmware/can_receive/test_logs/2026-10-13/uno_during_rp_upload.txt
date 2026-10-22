@@ -1,0 +1,80 @@
+[+449ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+1440ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+2447ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+3448ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+4448ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+5443ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+6449ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+7450ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+8459ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+9449ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+10448ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+11453ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+12449ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+13442ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+14454ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+15451ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+16475ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+17447ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+18453ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+19445ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+20463ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: failed (rc=-60003)
+
+[+21462ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+22449ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+23449ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+24448ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+25458ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+26458ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+27449ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+28444ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+29449ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+30444ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+31450ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+32444ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+33450ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+34444ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+35445ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+36445ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+37464ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+
+[+38464ms COM4] TX STD id=0x012 DLC=5 ASCII=hello: accepted (rc=1)
+
+[+39447ms COM4] TX EXT id=0x00ABCDEF DLC=5 ASCII=world: accepted (rc=1)
+

@@ -1,0 +1,57 @@
+dfu-util 0.11-arduino4
+
+Copyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.
+Copyright 2010-2021 Tormod Volden and Stefan Schmidt
+This program is Free Software and has ABSOLUTELY NO WARRANTY
+Please report bugs to http://sourceforge.net/p/dfu-util/tickets/
+
+Opening DFU capable USB device...
+Device ID 2341:0069
+Run-Time device DFU version 0101
+Claiming USB DFU (Run-Time) Interface...
+Setting Alternate Interface zero...
+Determining device status...
+DFU state(0) = appIDLE, status(0) = No error condition is present
+Device really in Run-Time Mode, send DFU detach request...
+Device will detach and reattach...
+Opening DFU USB Device...
+Claiming USB DFU Interface...
+Setting Alternate Interface #0 ...
+Determining device status...
+DFU state(2) = dfuIDLE, status(0) = No error condition is present
+DFU mode device DFU version 0101
+Device returned transfer size 64
+Copying data from PC to DFU device
+
+Download	[                         ]   0%            0 bytes
+Download	[=                        ]   4%         2176 bytes
+Download	[==                       ]   8%         4288 bytes
+Download	[===                      ]  12%         6400 bytes
+Download	[====                     ]  16%         8512 bytes
+Download	[=====                    ]  20%        10624 bytes
+Download	[======                   ]  24%        12800 bytes
+Download	[=======                  ]  28%        14912 bytes
+Download	[========                 ]  32%        17024 bytes
+Download	[=========                ]  36%        19136 bytes
+Download	[==========               ]  40%        21248 bytes
+Download	[===========              ]  44%        23360 bytes
+Download	[============             ]  48%        25536 bytes
+Download	[=============            ]  52%        27648 bytes
+Download	[==============           ]  56%        29760 bytes
+Download	[===============          ]  60%        31872 bytes
+Download	[===============          ]  63%        33472 bytes
+Download	[================         ]  64%        33984 bytes
+Download	[=================        ]  68%        36096 bytes
+Download	[==================       ]  72%        38272 bytes
+Download	[===================      ]  76%        40384 bytes
+Download	[====================     ]  80%        42496 bytes
+Download	[=====================    ]  84%        44608 bytes
+Download	[======================   ]  88%        46720 bytes
+Download	[=======================  ]  92%        48896 bytes
+Download	[======================== ]  96%        51008 bytes
+Download	[=========================] 100%        53016 bytes
+Download done.
+DFU state(7) = dfuMANIFEST, status(0) = No error condition is present
+DFU state(2) = dfuIDLE, status(0) = No error condition is present
+Done!
+New upload port: COM4 (serial)

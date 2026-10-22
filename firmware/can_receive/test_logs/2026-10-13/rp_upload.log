@@ -1,0 +1,6 @@
+Resetting COM3
+Converting to uf2, output size: 153088, start address: 0x2000
+Scanning for RP2040 devices
+Flashing D: (RP2350)
+Wrote 153088 bytes to D:/NEW.UF2
+New upload port: COM3 (serial)

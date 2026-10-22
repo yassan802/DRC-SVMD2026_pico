@@ -1,0 +1,57 @@
+[
+  {
+    "Capture": "initial_capture.txt",
+    "TxAccepted": 15,
+    "RxFrames": 15,
+    "Hello": 8,
+    "World": 7,
+    "SequenceGaps": 0,
+    "SenderEventCount": 0,
+    "FirstStatus": "STATUS rx=314 hello_ok=157 world_ok=157 parse_errors=1 driver_overflows=0 queue_drops=0",
+    "LastStatus": "STATUS rx=324 hello_ok=162 world_ok=162 parse_errors=1 driver_overflows=0 queue_drops=0"
+  },
+  {
+    "Capture": "stable_capture.txt",
+    "TxAccepted": 30,
+    "RxFrames": 30,
+    "Hello": 15,
+    "World": 15,
+    "SequenceGaps": 0,
+    "SenderEventCount": 0,
+    "FirstStatus": "STATUS rx=490 hello_ok=245 world_ok=245 parse_errors=1 driver_overflows=0 queue_drops=0",
+    "LastStatus": "STATUS rx=515 hello_ok=258 world_ok=257 parse_errors=1 driver_overflows=0 queue_drops=0"
+  },
+  {
+    "Capture": "after_uno_upload.txt",
+    "TxAccepted": 35,
+    "RxFrames": 35,
+    "Hello": 18,
+    "World": 17,
+    "SequenceGaps": 0,
+    "SenderEventCount": 0,
+    "FirstStatus": "STATUS rx=633 hello_ok=317 world_ok=316 parse_errors=1 driver_overflows=0 queue_drops=0",
+    "LastStatus": "STATUS rx=668 hello_ok=335 world_ok=333 parse_errors=1 driver_overflows=0 queue_drops=0"
+  },
+  {
+    "Capture": "after_both_uploads.txt",
+    "TxAccepted": 30,
+    "RxFrames": 30,
+    "Hello": 15,
+    "World": 15,
+    "SequenceGaps": 0,
+    "SenderEventCount": 0,
+    "FirstStatus": "STATUS rx=63 hello_ok=31 world_ok=32 parse_errors=1 driver_overflows=0 queue_drops=0",
+    "LastStatus": "STATUS rx=93 hello_ok=46 world_ok=47 parse_errors=2 driver_overflows=0 queue_drops=0"
+  },
+  {
+    "Capture": "extended_observation.txt",
+    "TxAccepted": 45,
+    "RxFrames": 45,
+    "Hello": 22,
+    "World": 23,
+    "SequenceGaps": 0,
+    "SenderEventCount": 0,
+    "FirstStatus": "STATUS rx=282 hello_ok=141 world_ok=141 parse_errors=2 driver_overflows=0 queue_drops=0",
+    "LastStatus": "STATUS rx=322 hello_ok=161 world_ok=161 parse_errors=2 driver_overflows=0 queue_drops=0"
+  }
+]
